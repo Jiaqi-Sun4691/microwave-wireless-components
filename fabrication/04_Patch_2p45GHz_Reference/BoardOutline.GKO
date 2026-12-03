@@ -1,0 +1,15 @@
+G04 Patch2450 - mm, origin at lower left*
+%TF.FileFunction,Profile,NP*%
+%TF.FilePolarity,Positive*%
+%FSLAX36Y36*%
+%MOMM*%
+%ADD10C,0.100*%
+%LPD*%
+G01*
+D10*
+X0Y0D02*
+X60000000Y0D01*
+X60000000Y55000000D01*
+X0Y55000000D01*
+X0Y0D01*
+M02*

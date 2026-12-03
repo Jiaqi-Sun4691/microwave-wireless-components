@@ -1,0 +1,6 @@
+南科大：https://www.sustech.edu.cn/zh/school_logo.html
+源文件：https://www.sustech.edu.cn/uploads/%E6%A0%A1%E5%BE%BD.rar
+电子系：https://eee.sustech.edu.cn/about/vi/cid/49.html?lang=zh-cn
+源文件：https://eee.sustech.edu.cn/uploads/202607/08101257_12316_87763052%5B-%5D%E7%94%B5%E5%AD%90%E7%B3%BBlogo.rar
+本项目取两个官方标识的主体图形，保持纵横比例，转为单色 PCB 丝印。完整圆徽细字不适合最小板的印刷尺度，因此未保留。图形数据见 logo_geometry.json。
+学校及院系标识的相关权利归原权利人所有。

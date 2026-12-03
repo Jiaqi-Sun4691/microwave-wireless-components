@@ -1,0 +1,214 @@
+{
+  "id": "03_Branchline_1p45GHz",
+  "title": "BRANCHLINE 1.45GHz",
+  "hfss_project": "Branchline1450_final",
+  "hfss_script": "build_branchline1450_final.py",
+  "width_mm": 60.0,
+  "height_mm": 50.0,
+  "ports": 4,
+  "top_copper_area_mm2": 712.8201148893993,
+  "silk_labels": [
+    {
+      "text": "姜力维 孙佳琦 王玉衡 康群昕",
+      "x_mm": 15.15,
+      "y_mm": 1.0,
+      "height_mm": 2.2
+    },
+    {
+      "text": "BRANCHLINE 1.45GHz REV1",
+      "x_mm": 19.650000000000002,
+      "y_mm": 47.0,
+      "height_mm": 1.8
+    },
+    {
+      "text": "P1 IN",
+      "x_mm": 5.5,
+      "y_mm": 43.91442128,
+      "height_mm": 1.5
+    },
+    {
+      "text": "P2 THRU",
+      "x_mm": 46.0,
+      "y_mm": 43.91442128,
+      "height_mm": 1.5
+    },
+    {
+      "text": "P4 ISO",
+      "x_mm": 5.5,
+      "y_mm": 5.88557872,
+      "height_mm": 1.5
+    },
+    {
+      "text": "P3 COUP",
+      "x_mm": 46.0,
+      "y_mm": 5.88557872,
+      "height_mm": 1.5
+    },
+    {
+      "text": "SUSTech",
+      "x_mm": 19.3,
+      "y_mm": 16.5,
+      "height_mm": 1.4
+    },
+    {
+      "text": "SUSTech official central graphic",
+      "x_mm": 20,
+      "y_mm": 19,
+      "width_mm": 7,
+      "height_mm": 10.329268292682926
+    },
+    {
+      "text": "EEE",
+      "x_mm": 35,
+      "y_mm": 16.5,
+      "height_mm": 1.4
+    },
+    {
+      "text": "EEE official central graphic",
+      "x_mm": 33,
+      "y_mm": 19,
+      "width_mm": 7,
+      "height_mm": 11.166424418604649
+    }
+  ],
+  "ground_vias_mm": [
+    [
+      2.8000000000000007,
+      37.26442128
+    ],
+    [
+      2.8000000000000007,
+      42.964421279999996
+    ],
+    [
+      57.2,
+      37.26442128
+    ],
+    [
+      57.2,
+      42.964421279999996
+    ],
+    [
+      57.2,
+      7.03557872
+    ],
+    [
+      57.2,
+      12.73557872
+    ],
+    [
+      2.8000000000000007,
+      7.03557872
+    ],
+    [
+      2.8000000000000007,
+      12.73557872
+    ]
+  ],
+  "drill_mm": 0.5,
+  "gerber_parse": [
+    {
+      "layer": "GTL",
+      "parsed_objects": 10,
+      "bbox_mm": [
+        [
+          0.25,
+          6.035579
+        ],
+        [
+          59.75,
+          43.964421
+        ]
+      ],
+      "roundtrip_difference_mm2": 0.00010164016032377878
+    },
+    {
+      "layer": "GBL",
+      "parsed_objects": 1,
+      "bbox_mm": [
+        [
+          0.25,
+          0.25
+        ],
+        [
+          59.75,
+          49.75
+        ]
+      ],
+      "roundtrip_difference_mm2": 0.0
+    },
+    {
+      "layer": "GTS",
+      "parsed_objects": 1,
+      "bbox_mm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          60.0,
+          50.0
+        ]
+      ],
+      "roundtrip_difference_mm2": 0.0
+    },
+    {
+      "layer": "GBS",
+      "parsed_objects": 1,
+      "bbox_mm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          60.0,
+          50.0
+        ]
+      ],
+      "roundtrip_difference_mm2": 0.0
+    },
+    {
+      "layer": "GTO",
+      "parsed_objects": 119,
+      "bbox_mm": [
+        [
+          5.521172,
+          0.691897
+        ],
+        [
+          51.246445,
+          48.306637
+        ]
+      ],
+      "roundtrip_difference_mm2": 0.00013907252752060834
+    },
+    {
+      "layer": "GBO",
+      "parsed_objects": 0,
+      "bbox_mm": null,
+      "roundtrip_difference_mm2": 0.0
+    },
+    {
+      "layer": "GKO",
+      "parsed_objects": 4,
+      "bbox_mm": [
+        [
+          -0.025,
+          -0.025
+        ],
+        [
+          60.025,
+          50.025
+        ]
+      ],
+      "roundtrip_difference_mm2": null
+    }
+  ],
+  "notes": [
+    "Plated 0.5 mm ground vias",
+    "Full solder mask opening on top and bottom, per course instructions",
+    "SMA body to ground pads and bottom ground; center pin to center pad; do not bridge",
+    "EPRJ generated in offline project format; Gerber ZIP is the fabrication master",
+    "Two official central logo graphics adapted for monochrome PCB silk; fine circular text omitted"
+  ]
+}

@@ -1,0 +1,8 @@
+*.aedtresults/
+*.aedt.lock
+*.lock
+__pycache__/
+*.pyc
+temp/
+*_status.txt
+*_validation.txt

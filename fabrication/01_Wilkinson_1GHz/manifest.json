@@ -1,0 +1,206 @@
+{
+  "id": "01_Wilkinson_1GHz",
+  "title": "WILKINSON 1.00GHz",
+  "hfss_project": "Wilkinson1000_final",
+  "hfss_script": "build_wilkinson1000_final.py",
+  "width_mm": 61.92141481,
+  "height_mm": 33.4584303,
+  "ports": 3,
+  "top_copper_area_mm2": 397.8187016584129,
+  "silk_labels": [
+    {
+      "text": "姜力维 孙佳琦 王玉衡 康群昕",
+      "x_mm": 16.110707405,
+      "y_mm": 1.0,
+      "height_mm": 2.2
+    },
+    {
+      "text": "WILKINSON 1.00GHz REV1",
+      "x_mm": 21.060707405000002,
+      "y_mm": 30.458430300000003,
+      "height_mm": 1.8
+    },
+    {
+      "text": "P1 IN",
+      "x_mm": 4.9,
+      "y_mm": 19.42921515,
+      "height_mm": 1.4
+    },
+    {
+      "text": "P2 OUT",
+      "x_mm": 47.92141481,
+      "y_mm": 29.22921515,
+      "height_mm": 1.4
+    },
+    {
+      "text": "P3 OUT",
+      "x_mm": 47.92141481,
+      "y_mm": 9.429215150000001,
+      "height_mm": 1.4
+    },
+    {
+      "text": "R1 100R",
+      "x_mm": 44.9214148,
+      "y_mm": 16.12921515,
+      "height_mm": 1.5
+    },
+    {
+      "text": "SUSTech",
+      "x_mm": 13.3,
+      "y_mm": 9.5,
+      "height_mm": 1.4
+    },
+    {
+      "text": "SUSTech official central graphic",
+      "x_mm": 14,
+      "y_mm": 12,
+      "width_mm": 7,
+      "height_mm": 10.329268292682926
+    },
+    {
+      "text": "EEE",
+      "x_mm": 28.5,
+      "y_mm": 9.5,
+      "height_mm": 1.4
+    },
+    {
+      "text": "EEE official central graphic",
+      "x_mm": 26.5,
+      "y_mm": 12,
+      "width_mm": 7,
+      "height_mm": 11.166424418604649
+    }
+  ],
+  "ground_vias_mm": [
+    [
+      2.8000000000000007,
+      13.879215150000002
+    ],
+    [
+      2.8000000000000007,
+      19.579215150000003
+    ],
+    [
+      59.1214148,
+      23.87921515
+    ],
+    [
+      59.1214148,
+      29.579215150000003
+    ],
+    [
+      59.1214148,
+      3.879215150000002
+    ],
+    [
+      59.1214148,
+      9.579215150000001
+    ]
+  ],
+  "drill_mm": 0.5,
+  "gerber_parse": [
+    {
+      "layer": "GTL",
+      "parsed_objects": 7,
+      "bbox_mm": [
+        [
+          0.25,
+          2.879215
+        ],
+        [
+          61.671415,
+          30.579215
+        ]
+      ],
+      "roundtrip_difference_mm2": 7.683041151779043e-05
+    },
+    {
+      "layer": "GBL",
+      "parsed_objects": 1,
+      "bbox_mm": [
+        [
+          0.25,
+          0.25
+        ],
+        [
+          61.671415,
+          33.20843
+        ]
+      ],
+      "roundtrip_difference_mm2": 2.468852640809415e-05
+    },
+    {
+      "layer": "GTS",
+      "parsed_objects": 1,
+      "bbox_mm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          61.921415,
+          33.45843
+        ]
+      ],
+      "roundtrip_difference_mm2": 2.493352641060197e-05
+    },
+    {
+      "layer": "GBS",
+      "parsed_objects": 1,
+      "bbox_mm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          61.921415,
+          33.45843
+        ]
+      ],
+      "roundtrip_difference_mm2": 2.493352641060197e-05
+    },
+    {
+      "layer": "GTO",
+      "parsed_objects": 118,
+      "bbox_mm": [
+        [
+          4.916094,
+          0.691897
+        ],
+        [
+          52.099852,
+          31.772077
+        ]
+      ],
+      "roundtrip_difference_mm2": 0.000135686301540587
+    },
+    {
+      "layer": "GBO",
+      "parsed_objects": 0,
+      "bbox_mm": null,
+      "roundtrip_difference_mm2": 0.0
+    },
+    {
+      "layer": "GKO",
+      "parsed_objects": 4,
+      "bbox_mm": [
+        [
+          -0.025,
+          -0.025
+        ],
+        [
+          61.946415,
+          33.48343
+        ]
+      ],
+      "roundtrip_difference_mm2": null
+    }
+  ],
+  "notes": [
+    "Plated 0.5 mm ground vias",
+    "Full solder mask opening on top and bottom, per course instructions",
+    "SMA body to ground pads and bottom ground; center pin to center pad; do not bridge",
+    "EPRJ generated in offline project format; Gerber ZIP is the fabrication master",
+    "Two official central logo graphics adapted for monochrome PCB silk; fine circular text omitted"
+  ]
+}

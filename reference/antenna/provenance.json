@@ -1,0 +1,102 @@
+{
+  "source_repository": "https://github.com/JaredJiangliwei/microwave-patch-antenna-2450",
+  "commit": "0c1f81f220b46f6296695e5c16611628a2f2ce30",
+  "source_path": "hardware/reference/gerber/Patch2450_Gerber.zip",
+  "sha256": "63e33013b70b40d4f386960c7be4c9bb8f209cb4207a817dcdb057a48c529080",
+  "width_mm": 60,
+  "height_mm": 55,
+  "source_reported_results": {
+    "nominal_S11_dB": -17.47,
+    "band_lower_GHz": 2.42101,
+    "band_upper_GHz": 2.49717
+  },
+  "verification": "Gerber and drill parsed; original copper, mask, outline and drill preserved byte for byte; top silk adds frequency, revision, P1 RF and two monochrome central logo graphics; not re-solved or measured in this task",
+  "gerber_parse": {
+    "BoardOutline.GKO": {
+      "objects": 4,
+      "bounds_mm": [
+        [
+          -0.05,
+          -0.05
+        ],
+        [
+          60.05,
+          55.05
+        ]
+      ]
+    },
+    "BottomLayer.GBL": {
+      "objects": 1,
+      "bounds_mm": [
+        [
+          0.25,
+          0.25
+        ],
+        [
+          59.75,
+          54.75
+        ]
+      ]
+    },
+    "BottomSolderMask.GBS": {
+      "objects": 1,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          60.0,
+          55.0
+        ]
+      ]
+    },
+    "Drill_PTH_Through.DRL": {
+      "objects": 4,
+      "diameters_mm": [
+        0.3
+      ]
+    },
+    "TopLayer.GTL": {
+      "objects": 3,
+      "bounds_mm": [
+        [
+          11.385,
+          0.25
+        ],
+        [
+          48.615,
+          43.45
+        ]
+      ]
+    },
+    "TopOverlay.GTO": {
+      "objects": 360,
+      "bounds_mm": [
+        [
+          2.0979200000000002,
+          1.46136
+        ],
+        [
+          58.0875,
+          52.18917
+        ]
+      ]
+    },
+    "TopSolderMask.GTS": {
+      "objects": 1,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          60.0,
+          55.0
+        ]
+      ]
+    }
+  },
+  "fabrication_zip": "04_Patch_2p45GHz_Reference_Gerber.zip",
+  "fabrication_sha256": "76816b7befd9a171c059f7c5cb08d9613fbd6282feedb50d8d6118ec2f8e8cc3"
+}

@@ -1,0 +1,118 @@
+{
+  "Wilkinson1000_final": {
+    "nominal_GHz": 1.0,
+    "at_nearest_sample": {
+      "f_GHz": 1.0,
+      "S11_dB": -28.8541722569846,
+      "S21_dB": -3.29122339157214,
+      "S31_dB": -3.28939388818221,
+      "isolation_dB": -28.9549856287535,
+      "imbalance_dB": 0.0018295033899300428,
+      "phase_difference_deg": -0.00659588471600614,
+      "S22_dB": -28.4721454626935
+    },
+    "all_criteria_at_sample": true,
+    "simultaneous_pass_bands": [
+      {
+        "lower_GHz": 0.7861639250616231,
+        "upper_GHz": 1.1253860228558286,
+        "bandwidth_MHz": 339.2220977942054,
+        "contains_nominal": true
+      }
+    ],
+    "note": "Simulation only; verify matching convergence record. Band edges estimated from samples; an edge at sweep limit is truncated. No measured data.",
+    "convergence": {
+      "converged": true,
+      "max_delta_s": 0.0026335,
+      "consecutive_passes": 2
+    },
+    "matching_center_GHz": 1.02583333333333,
+    "matching_center_offset_percent": 2.5833333333330044,
+    "passband_midpoint_GHz": 0.9557749739587258,
+    "passband_midpoint_offset_percent": 4.422502604127421,
+    "adaptive_vs_sweep_max_absolute_difference": 1.9895196601282805e-13,
+    "touchstone_validation": {
+      "max_reciprocity_error": 8.993369330015753e-15,
+      "max_singular_value": 0.9822700976955869,
+      "csv_magnitude_max_error_dB": 1e-05
+    },
+    "touchstone_frequency_samples": 601
+  },
+  "Wilkinson2450_final": {
+    "nominal_GHz": 2.45,
+    "at_nearest_sample": {
+      "f_GHz": 2.45,
+      "S11_dB": -26.7091877179018,
+      "S21_dB": -3.48996998304909,
+      "S31_dB": -3.48719608892692,
+      "isolation_dB": -27.2687128735872,
+      "imbalance_dB": 0.0027738941221699953,
+      "phase_difference_deg": 0.022748689209208806,
+      "S22_dB": -29.7819777729481
+    },
+    "all_criteria_at_sample": true,
+    "simultaneous_pass_bands": [
+      {
+        "lower_GHz": 2.000263001684493,
+        "upper_GHz": 2.8648138972964836,
+        "bandwidth_MHz": 864.5508956119908,
+        "contains_nominal": true
+      }
+    ],
+    "note": "Simulation only; verify matching convergence record. Band edges estimated from samples; an edge at sweep limit is truncated. No measured data.",
+    "convergence": {
+      "converged": true,
+      "max_delta_s": 0.0038068,
+      "consecutive_passes": 2
+    },
+    "matching_center_GHz": 2.39283333333333,
+    "matching_center_offset_percent": 2.333333333333484,
+    "passband_midpoint_GHz": 2.4325384494904885,
+    "passband_midpoint_offset_percent": 0.7127163473270083,
+    "adaptive_vs_sweep_max_absolute_difference": 1.1368683772161603e-13,
+    "touchstone_validation": {
+      "max_reciprocity_error": 1.0621649372778636e-14,
+      "max_singular_value": 0.971910100679139,
+      "csv_magnitude_max_error_dB": 1e-05
+    },
+    "touchstone_frequency_samples": 601
+  },
+  "Branchline1450_final": {
+    "nominal_GHz": 1.45,
+    "at_nearest_sample": {
+      "f_GHz": 1.45,
+      "S11_dB": -29.7529757713694,
+      "S21_dB": -3.48650910300747,
+      "S31_dB": -3.50105982062497,
+      "isolation_dB": -37.4403418897839,
+      "imbalance_dB": 0.01455071761749993,
+      "phase_difference_deg": 89.54525524185294
+    },
+    "all_criteria_at_sample": true,
+    "simultaneous_pass_bands": [
+      {
+        "lower_GHz": 1.3720165338053179,
+        "upper_GHz": 1.5344797038705917,
+        "bandwidth_MHz": 162.46317006527389,
+        "contains_nominal": true
+      }
+    ],
+    "note": "Simulation only; verify matching convergence record. Band edges estimated from samples; an edge at sweep limit is truncated. No measured data.",
+    "convergence": {
+      "converged": true,
+      "max_delta_s": 0.0032588,
+      "consecutive_passes": 2
+    },
+    "matching_center_GHz": 1.45,
+    "matching_center_offset_percent": 0.0,
+    "passband_midpoint_GHz": 1.453248118837955,
+    "passband_midpoint_offset_percent": 0.22400819572103103,
+    "adaptive_vs_sweep_max_absolute_difference": 1.021405182655144e-14,
+    "touchstone_validation": {
+      "max_reciprocity_error": 9.212175479737627e-15,
+      "max_singular_value": 0.9875278470253641,
+      "csv_magnitude_max_error_dB": 1e-05
+    },
+    "touchstone_frequency_samples": 601
+  }
+}

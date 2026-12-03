@@ -1,0 +1,17 @@
+G04 Patch2450 - mm, origin at lower left*
+%TF.FileFunction,Soldermask,Bot*%
+%TF.FilePolarity,Negative*%
+%FSLAX36Y36*%
+%MOMM*%
+%ADD10C,0.100*%
+%LPD*%
+G01*
+D10*
+G36*
+X0Y0D02*
+X60000000Y0D01*
+X60000000Y55000000D01*
+X0Y55000000D01*
+X0Y0D01*
+G37*
+M02*
