@@ -4,6 +4,23 @@
 
 本项目包含 1 GHz / 2.45 GHz Wilkinson 功分器、1.45 GHz 分支线耦合器，以及姜力维提供的 2.45 GHz 贴片天线参考版。前三款完成本次 HFSS 仿真与制造文件核对；天线引用原仓库数据。PCB 实物制作、焊接、VNA 实测和通信系统演示尚未完成。
 
+## 发给组员的统一入口
+
+**分享当前仓库链接即可。下单、焊接、仿真复核和报告参考资料都能从本页找到。**
+
+需要继续修改或完善时，先看 [接手与改进说明](docs/接手与改进说明.txt)。工程和脚本均已提供，说明中包含修改 HFSS 后同步 PCB、重新验收和更新版本的步骤。
+
+[下载全部项目文件（ZIP）](https://github.com/Jiaqi-Sun4691/microwave-wireless-components/archive/refs/heads/main.zip)。下载后先解压；GitHub 单个文件页面也可点 Download raw file 下载。
+
+| 需要做什么 | 从哪里开始 |
+|---|---|
+| PCB 下单与焊接 | [中文操作指南](docs/PCB下单与焊接指南.pdf)，下方四款 Gerber 表格 |
+| 查看板子、姓名和 Logo | [1 GHz 功分器](fabrication/01_Wilkinson_1GHz/01_Wilkinson_1GHz_Top.png)、[2.45 GHz 功分器](fabrication/02_Wilkinson_2p45GHz/02_Wilkinson_2p45GHz_Top.png)、[耦合器](fabrication/03_Branchline_1p45GHz/03_Branchline_1p45GHz_Top.png)、[天线](fabrication/04_Patch_2p45GHz_Reference/04_Patch_2p45GHz_Reference_Top.png) |
+| 打开工程、查看原始数据 | [三款 HFSS 工程与 CSV / Touchstone](simulation)、[天线参考工程](reference/antenna)、各制造目录中的嘉立创离线工程 |
+| 写报告、准备答辩 | [三款仿真验收摘要](docs/三款器件仿真验收摘要.pdf)、[朋友的天线原始报告](reference/antenna/original_materials/微带天线报告.docx)、[课程要求清单](docs/课程要求与验收清单.txt) |
+| 测量并记录真实结果 | [VNA 实测记录模板](docs/VNA实测记录模板.txt) |
+| 重建或复核项目 | [重建说明与复核工具](scripts)、[天线原始练习资料说明](reference/antenna/original_materials/资料说明.txt) |
+
 ## 下单从这里开始
 
 先阅读 [PCB 下单与焊接指南](docs/PCB下单与焊接指南.pdf)。下表每行是一款板，分别上传对应 ZIP。不要把整个仓库压缩包上传给工厂。

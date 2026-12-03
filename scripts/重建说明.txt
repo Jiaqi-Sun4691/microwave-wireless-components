@@ -3,3 +3,7 @@ HFSS：将某个 build_*_final.py 复制到独立空目录，用 HFSS 2018.2 的
 PCB：Windows 下安装 Python 依赖 requirements.txt，再执行 build_fabrication.py。需系统的 SimHei / Microsoft YaHei 字体；读取同目录 HFSS 建模脚本中的几何，输出 fabrication 下前三款 Gerber、EPRJ、顶视图和清单。脚本不调用 HFSS 求解，也不重新生成天线参考版。
 
 制造生成器会回读每层 Gerber，与建模几何做面积差核对，并检查钻孔和文字、Logo 与铜的间距。EPRJ 数据库结构已检查，但没有完成嘉立创 GUI 往返导出验证；工厂下单以 Gerber ZIP 为准。
+
+复核下载文件：安装普通 Python 3 后，在仓库根目录执行 python scripts/verify_delivery.py。无第三方依赖，会由 CSV 重新计算三款器件的名义频点指标和同时达标带宽，并核对所有已发布文件的 SHA-256。
+
+serial.acf：可选的 HFSS 本机串行计算配置，1 个任务、2 个 CPU 核心、60% 内存，不依赖远程主机。需要时在 HFSS 的计算配置中导入；请按实际许可证与电脑资源选择。

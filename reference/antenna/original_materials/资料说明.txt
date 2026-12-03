@@ -1,0 +1,5 @@
+微带天线报告.docx：用户提供的朋友原始报告，内容与排版保持不变。报告的 60 × 55 mm 参考模型结果与本仓库引用的天线仿真数据一致。报告记录 OSP 表面处理；当前四款板的统一下单选项请以 PCB 下单与焊接指南为准。
+
+Patch2450_Handmade_Sharing.eprj：朋友手绘练习的共享副本，仅清理离线工程中的账号字段，PCB/原理图设计内容保持不变。源文件与朋友仓库 hardware/handmade/source/Patch2450_Handmade.eprj 的 Git blob 83af51631c65f0da6015757112288dcd33c5afea 一致。此文件用于学习与修改，不是本项目最终天线下单入口。
+
+正式天线制造文件：fabrication/04_Patch_2p45GHz_Reference/04_Patch_2p45GHz_Reference_Gerber.zip。
