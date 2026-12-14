@@ -1,0 +1,70 @@
+{
+  "baseline": {
+    "state": "exported",
+    "converged": true,
+    "last_deltaS": 0.0032588,
+    "adaptive_sweep_max_abs_difference": 1.021405182655144e-14,
+    "touchstone_csv_magnitudes_agree": true,
+    "nominal": {
+      "f_GHz": 1.45,
+      "S11_dB": -29.7529757713694,
+      "S21_dB": -3.48650910300747,
+      "S31_dB": -3.50105982062497,
+      "S41_dB": -37.4403418897839,
+      "imbalance_dB": 0.01455071761749993,
+      "phase_deg": 89.54525524185294
+    },
+    "passes_at_nominal": true,
+    "S11_min_GHz": 1.45,
+    "S41_min_GHz": 1.452,
+    "pass_bands": [
+      {
+        "low_GHz": 1.3720165338053179,
+        "high_GHz": 1.5344797038705917,
+        "BW_MHz": 162.46317006527389
+      }
+    ]
+  },
+  "h153_er44": {
+    "name": "h153_er44",
+    "h_mm": 1.53,
+    "er": 4.4,
+    "tand": 0.02,
+    "t_mm": 0.035,
+    "state": "exported",
+    "converged": true,
+    "last_deltaS": 0.0034793,
+    "adaptive_sweep_max_abs_difference": 9.947598300641403e-14,
+    "touchstone_csv_magnitudes_agree": true,
+    "nominal": {
+      "f_GHz": 1.45,
+      "S11_dB": -28.5355620978116,
+      "S21_dB": -3.45122558328392,
+      "S31_dB": -3.53939281057324,
+      "S41_dB": -33.7511745975395,
+      "imbalance_dB": 0.08816722728932014,
+      "phase_deg": 89.58498401708141
+    },
+    "passes_at_nominal": true,
+    "S11_min_GHz": 1.436,
+    "S41_min_GHz": 1.437,
+    "pass_bands": [
+      {
+        "low_GHz": 1.3574033715864153,
+        "high_GHz": 1.5201141048837046,
+        "BW_MHz": 162.71073329728924
+      }
+    ]
+  },
+  "termination_example": {
+    "matched_50ohm": {
+      "S11_dB": -29.752975771369403,
+      "S21_dB": -3.486509103007474
+    },
+    "ideal_open_at_reference_plane": {
+      "S11_dB": -2.015544323988107,
+      "S21_dB": -9.584936553350122
+    },
+    "limitation": "Calculation from baseline simulated S matrix, not measurement. Actual open SMA phase and launches are not represented."
+  }
+}
